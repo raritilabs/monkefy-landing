@@ -1,2 +1,2 @@
 # monkefy-landing
-Landing page for Monkefy
+Landing page for Monkefy - Caretaker of your stables
