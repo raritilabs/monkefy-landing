@@ -22,6 +22,20 @@ python3 -m http.server 8080   # or any static server
 # open http://localhost:8080
 ```
 
+## Publish (GitHub Pages from `prod`)
+
+Production publishes from the **`prod`** branch via [GitHub Pages](https://pages.github.com/).
+
+1. Keep `main` as the integration branch.
+2. Merge `main` → `prod` when you want to ship.
+3. In the repo **Settings → Pages**:
+   - **Source:** GitHub Actions  
+     (preferred — uses [`.github/workflows/pages.yml`](.github/workflows/pages.yml) on pushes to `prod`)  
+   - **or** Deploy from a branch → Branch: `prod` / folder: `/` (root)
+4. Site URL will be `https://raritilabs.github.io/monkefy-landing/` (or a custom domain once configured).
+
+> Note: this repo is private. GitHub Pages on private repositories requires a plan that includes private Pages.
+
 ## Structure
 
 | File | Purpose |
@@ -30,5 +44,7 @@ python3 -m http.server 8080   # or any static server
 | `styles.css` | Brand tokens, layout, boot/idle animations, responsive rules |
 | `script.js`  | Bar spring physics, eye tracking, payment pulses, mini-ledger, confetti, terminal typing |
 | `favicon.svg` | Squircle app icon (citrus mark on ink) |
+| `.nojekyll` | Disable Jekyll processing on GitHub Pages |
+| `.github/workflows/pages.yml` | Deploy `prod` to GitHub Pages |
 
 © Rariti.
