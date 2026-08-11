@@ -152,7 +152,7 @@
     ],
     transfer: [
       ['wire → Northwind', 250.00], ['SEPA → Lisbon', 120.00],
-      ['payroll batch', 480.00], ['ACH ← Lead Bank', -500.00],
+      ['payroll batch', 480.00], ['ACH ← operating acct', -500.00],
     ],
   };
 
